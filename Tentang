@@ -1,0 +1,23 @@
+Project Overview
+Ini adalah Aplikasi Greeting - sebuah aplikasi Flutter sederhana untuk UTS (Ujian Tengah Semester).
+
+Fitur Utama:
+Halaman Utama (HalamanTampil):
+
+Field input untuk memasukkan teks greeting/sapaan
+Tombol "Tampil" untuk menampilkan teks yang diinput
+Tombol "Ke halaman detail" untuk navigasi ke halaman berikutnya
+Menampilkan teks greeting yang sudah diinput
+Section dengan ikon dan teks "AI sebagai asisten belajar coding"
+Halaman Detail (DetailGreeting):
+
+Menerima parameter greeting dari halaman utama
+Menampilkan greeting yang dikirim
+Tombol "kembali" untuk kembali ke halaman utama
+Teknologi:
+Framework: Flutter
+State Management & Navigation: Get package (^4.6.5)
+SDK: Dart 3.7.2+
+Architecture: Stateful widget untuk halaman utama
+Singkatnya, ini adalah aplikasi sederhana untuk praktik dasar Flutter seperti input handling, navigation, dan state management - cocok untuk assignment/UTS mahasiswa.
+
